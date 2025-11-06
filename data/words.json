@@ -1,0 +1,24 @@
+[
+  {
+    "word": "python",
+    "meaning": "编程语言",
+    "example": "Python is easy to learn.",
+    "add_date": "2025-11-06",
+    "review_count": 0,
+    "correct_count": 0,
+    "memory_level": 0,
+    "last_review": null,
+    "next_review": "2025-11-06"
+  },
+  {
+    "word": "algorithm",
+    "meaning": "算法",
+    "example": "The search algorithm is efficient.",
+    "add_date": "2025-11-06",
+    "review_count": 0,
+    "correct_count": 0,
+    "memory_level": 0,
+    "last_review": null,
+    "next_review": "2025-11-06"
+  }
+]
